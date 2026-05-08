@@ -1,12 +1,6 @@
-import { Stack } from 'expo-router';
+import { Slot } from 'expo-router';
 
 export default function Layout() {
-    return (
-        <Stack >
-            <Stack.Screen name="index" />
-             {/* <Stack.Screen name="cadastro" />
-            <Stack.Screen name="preview" />
-            <Stack.Screen name="sucesso" /> */}
-        </Stack>
-    );
+  return <Slot />;
+  {/* Recado ao professor: Troquei o Stack por Slot. Pelo visto o erro de Boolean estava acontecendo com o <Stack>. Como o <Slot> renderiza a tela atual, e quando fui testar seguir normalmente as rotas para as outras telas, então assim deixei. */}
 }
